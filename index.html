@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MĀIA: Meetings on AI Alignment</title>
+  <meta name="description" content="An online seminar and meeting place for researchers in Aotearoa New Zealand.">
+  <style>
+    :root {
+      --bg: #fdfdfb;
+      --text: #1d1d1b;
+      --muted: #5c5c58;
+      --accent: #2d6a3e;
+      --rule: #e2e2dc;
+      --card: #f4f4ef;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #161615;
+        --text: #e9e9e4;
+        --muted: #a4a49d;
+        --accent: #7fc28f;
+        --rule: #33332f;
+        --card: #1f1f1d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    main, header, footer { max-width: 44rem; margin: 0 auto; padding: 0 1rem; }
+    header { padding-top: 3rem; padding-bottom: 1rem; }
+    h1 { font-size: 2.6rem; margin: 0; letter-spacing: -0.02em; }
+    h1 + p { margin-top: 0.25rem; color: var(--muted); font-size: 1.15rem; }
+    h2 { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: 1.4rem; }
+    h3 { margin-bottom: 0.25rem; font-size: 1.05rem; }
+    a { color: var(--accent); }
+    nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 1.5rem; font-size: 0.95rem; }
+    nav a { text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .muted { color: var(--muted); }
+    .notice { background: var(--card); border-left: 4px solid var(--accent); border-radius: 4px; padding: 0.75rem 1rem; }
+    .cta { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0; }
+    .cta a {
+      padding: 0.55rem 1rem; border-radius: 6px; text-decoration: none;
+      background: var(--accent); color: var(--bg); font-weight: 600;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+    th, td { text-align: left; padding: 0.5rem 0.5rem 0.5rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+    .table-wrap { overflow-x: auto; }
+    ul { padding-left: 1.2rem; }
+    li { margin: 0.35rem 0; }
+    .board { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+    .board section { background: var(--card); border-radius: 8px; padding: 0.25rem 1rem 0.75rem; }
+    .board ul { padding-left: 1rem; font-size: 0.95rem; }
+    footer { margin-top: 4rem; padding-top: 1rem; padding-bottom: 3rem; border-top: 1px solid var(--rule); font-size: 0.9rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>MĀIA Meetings on AI Alignment</h1>
+  <p>An online seminar and meeting place for researchers in Aotearoa New Zealand interested in AI alignment</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#alignment">What is alignment?</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#">Mailing list</a> <!-- TODO: mailing list link -->
+    <a href="#">Discord</a>      <!-- TODO: Discord invite link -->
+    <a href="#noticeboard">Noticeboard</a>
+  </nav>
+</header>
+
+<main>
+
+  <section id="about">
+    <h2>About</h2>
+    <p class="notice">
+      Have ideas what NZ researchers can be doing to help AI alignment? Let us know.
+    </p>
+  </section>
+
+  <section id="alignment">
+    <h2>What is AI alignment?</h2>
+
+    <b>Fields/expertise relevant to AI safety</b>
+    <ul>
+      <li>Statistical learning theory</li>
+      <li>Algebraic geometry</li>
+      <li>Statistical physics</li>
+      <li>Dynamical systems</li>
+      <li>Geometry and topology</li>
+      <li>Probability and information theory</li>
+      <li>Computability theory</li>
+      <li>Complexity theory</li>
+      <li>Algorithmic information theory</li>
+      <li>Logic and theoretical computer science</li>
+      <li>Game theory and economics</li>
+      <li>Philosophy</li>
+      <li>Theoretical chemistry</li>
+    </ul>
+    <p class="muted">Is your field missing from this list? Let us know, or offer to give a talk.</p>
+
+    
+  </section>
+
+  <section id="schedule">
+    <h2>Talk schedule</h2>
+    <p>All times are NZT. We'll send joining links to the mailing list and post them on Discord.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Date</th><th>Speaker</th><th>Title</th><th>Slides</th></tr>
+        </thead>
+        <tbody>
+          <!-- TODO: add talks; link slides like <a href="slides/2027-01-talk.pdf">PDF</a> -->
+          <tr><td>TBA</td><td>TBA</td><td>TBA</td><td>–</td></tr>
+          <tr><td>TBA</td><td>TBA</td><td>TBA</td><td>–</td></tr>
+          <tr><td>TBA</td><td>TBA</td><td>TBA</td><td>–</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="notice">Want to give a talk or recommend a speaker for the seminar? Let us know.</p>
+  </section>
+
+  <section id="noticeboard">
+    <h2>Noticeboard</h2>
+    <p class="muted">Opportunities, resources and related activity, both in New Zealand and internationally.</p>
+    <p class="notice">Is something missing here? Want to advertise your own research program or invite people to a discussion group? Let us know.</p>
+
+    <div class="board">
+      <section>
+        <h3>Training</h3>
+        <ul>
+          <li><a href="#">TARA</a>: Technical Alignment Research Accelerator</li> <!-- TODO: link -->
+          <li><a href="#">Iliad Intensive</a></li> <!-- TODO: link -->
+          <li><a href="#">ARENA</a>: Alignment Research Engineer Accelerator</li> <!-- TODO: link -->
+          <li><a href="https://bluedot.org/">BlueDot Impact</a>: free online courses in AI safety</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#">Iliad Intensive course content</a></li> <!-- TODO: link -->
+        </ul>
+      </section>
+
+      <section>
+        <h3>Funding</h3>
+        <ul>
+          <li><a href="#">Tailwind</a></li> <!-- TODO: link + one-line description -->
+          <li>More to come</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Research in NZ</h3>
+        <ul>
+          <li>Are you working on alignment in NZ? Tell us and we'll list your work here.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Community groups</h3>
+        <ul>
+          <!-- TODO: add groups, e.g. <li><a href="URL">Group name</a>: one-line description</li> -->
+        </ul>
+      </section>
+
+      <section>
+        <h3>Policy</h3>
+        <ul>
+          <li><a href="https://www.goodancestors.org.nz/">Good Ancestors New Zealand</a>: Evidence-based policy to help New Zealand prepare for advanced AI.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>AI Safety Map</h3>
+        <ul>
+          <li><a href="https://aisafety.com/map">AI Safety Map</a>: the organisations, programmes and communities across the field</li>
+          <li><a href="https://aisafety.com/newsletter">AISafety.com newsletters</a>: regular updates on events, training, and funding</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Research venues</h3>
+        <ul>
+          <li><a href="#">Iliad Alignment Journal</a></li> <!-- TODO: link -->
+          <li><a href="https://www.lesswrong.com/">LessWrong</a>: where much alignment research is first shared and discussed</li>
+          <li><a href="https://www.alignmentforum.org/">AI Alignment Forum</a>: a forum for technical alignment research</li>
+        </ul>
+    </section>
+    
+    <section>
+        <h3>Conferences</h3>
+        <ul>
+            <li><a href="#">Iliad Conference</a></li> <!-- TODO: link -->
+            <li><a href="https://luma.com/AI_Safety_NZ"></a>AI Safety New Zealand Conference 2026</li>
+        </ul>
+      </section>
+    </div>
+  </section>
+
+  <section id="organisers">
+    <h2>Organisers</h2>
+    <ul>
+      <!-- TODO: add organisers -->
+      <li>Name, Affiliation</li>
+      <li>Name, Affiliation</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <p>MĀIA: Meetings on AI Alignment · Aotearoa New Zealand</p>
+  <div class="cta">
+    <a href="#">Mailing list</a> <!-- TODO: mailing list link -->
+    <a href="#">Discord</a>      <!-- TODO: Discord invite link -->
+    <a href="#">Contact us</a>   <!-- TODO: mailto: contact email -->
+  </div>
+</footer>
+
+</body>
+</html>
