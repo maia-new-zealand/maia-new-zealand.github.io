@@ -266,5 +266,35 @@
   </div>
 </footer>
 
+<script>
+  // Light/dark toggle. Follows the system setting until the visitor picks one.
+  (function () {
+    var root = document.documentElement;
+    var button = document.getElementById('theme-toggle');
+    var systemDark = window.matchMedia('(prefers-color-scheme: dark)');
+
+    function current() {
+      return root.dataset.theme || (systemDark.matches ? 'dark' : 'light');
+    }
+    function render() {
+      button.textContent = current() === 'dark' ? 'Light mode' : 'Dark mode';
+    }
+
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved === 'light' || saved === 'dark') root.dataset.theme = saved;
+    } catch (e) {}
+
+    button.addEventListener('click', function () {
+      var next = current() === 'dark' ? 'light' : 'dark';
+      root.dataset.theme = next;
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      render();
+    });
+    systemDark.addEventListener('change', render);
+    render();
+  })();
+</script>
+
 </body>
 </html>
