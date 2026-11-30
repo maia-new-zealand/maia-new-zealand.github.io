@@ -57,6 +57,16 @@
     .muted { color: var(--muted); }
     .notice { background: var(--card); border-left: 4px solid var(--accent); border-radius: 4px; padding: 0.75rem 1rem; }
     .cta { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0; }
+    .signup { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .signup input[type="email"] {
+      flex: 1 1 14rem; padding: 0.55rem 0.75rem; font: inherit;
+      color: var(--text); background: var(--bg); border: 1px solid var(--rule); border-radius: 6px;
+    }
+    .signup button {
+      padding: 0.55rem 1rem; font: inherit; font-weight: 600; cursor: pointer;
+      background: var(--accent); color: var(--bg); border: 0; border-radius: 6px;
+    }
+    .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     .cta a {
       padding: 0.55rem 1rem; border-radius: 6px; text-decoration: none;
       background: var(--accent); color: var(--bg); font-weight: 600;
@@ -84,7 +94,7 @@
     <a href="#about">About</a>
     <a href="#alignment">What is alignment?</a>
     <a href="#schedule">Schedule</a>
-    <a href="#">Mailing list</a> <!-- TODO: mailing list link -->
+    <a href="#mailing-list">Mailing list</a>
     <a href="#">Discord</a>      <!-- TODO: Discord invite link -->
     <a href="#noticeboard">Noticeboard</a>
   </nav>
@@ -221,6 +231,21 @@
     </div>
   </section>
 
+  <section id="mailing-list">
+    <h2>Mailing list</h2>
+    <p>Subscribe to hear about upcoming talks and joining links.</p>
+    <!-- Groups.io signup form -->
+    <form class="signup" action="https://groups.io/g/maianz/signup?u=5861163000493489212" method="post" name="groupsio-embedded-subscribe-form" target="_blank">
+      <label for="email" class="visually-hidden">Email address</label>
+      <input type="email" value="" name="email" id="email" placeholder="Email address" required>
+      <!-- Honeypot: real people should not fill this in. Do not remove, or bots will sign up. -->
+      <div style="position: absolute; left: -5000px;" aria-hidden="true">
+        <input type="text" name="b_5861163000493489212" tabindex="-1" value="">
+      </div>
+      <button type="submit" name="subscribe">Subscribe</button>
+    </form>
+  </section>
+
   <section id="organisers">
     <h2>Organisers</h2>
     <ul>
@@ -235,7 +260,7 @@
 <footer>
   <p>MĀIA: Meetings on AI Alignment · Aotearoa New Zealand</p>
   <div class="cta">
-    <a href="#">Mailing list</a> <!-- TODO: mailing list link -->
+    <a href="#mailing-list">Mailing list</a>
     <a href="#">Discord</a>      <!-- TODO: Discord invite link -->
     <a href="#">Contact us</a>   <!-- TODO: mailto: contact email -->
   </div>
