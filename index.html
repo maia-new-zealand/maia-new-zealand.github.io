@@ -10,19 +10,32 @@
       --bg: #fdfdfb;
       --text: #1d1d1b;
       --muted: #5c5c58;
-      --accent: #2d6a3e;
+      --accent: #4f7a28;
       --rule: #e2e2dc;
       --card: #f4f4ef;
     }
     @media (prefers-color-scheme: dark) {
-      :root {
+      :root:not([data-theme="light"]) {
         --bg: #161615;
         --text: #e9e9e4;
         --muted: #a4a49d;
-        --accent: #7fc28f;
+        --accent: #a6cf7a;
         --rule: #33332f;
         --card: #1f1f1d;
       }
+    }
+    :root[data-theme="dark"] {
+      --bg: #161615;
+      --text: #e9e9e4;
+      --muted: #a4a49d;
+      --accent: #a6cf7a;
+      --rule: #33332f;
+      --card: #1f1f1d;
+    }
+    .theme-toggle {
+      position: absolute; top: 1rem; right: 1rem;
+      padding: 0.35rem 0.75rem; font: inherit; font-size: 0.85rem; cursor: pointer;
+      color: var(--text); background: var(--card); border: 1px solid var(--rule); border-radius: 6px;
     }
     * { box-sizing: border-box; }
     body {
@@ -61,6 +74,8 @@
   </style>
 </head>
 <body>
+
+<button type="button" class="theme-toggle" id="theme-toggle">Light mode</button>
 
 <header>
   <h1>MĀIA Meetings on AI Alignment</h1>
