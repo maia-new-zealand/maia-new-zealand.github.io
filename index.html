@@ -76,7 +76,7 @@
   <h3>Join the discussion</h3>
   <p>Interested? Already discussing this in your department?</p>
   <p>
-    <strong>Get in touch</strong>: <span id="email">maianewzealand@pm.me</span>
+    <strong>Get in touch</strong>: <span id="contact-email">maianewzealand@pm.me</span>
     <button type="button" class="copy" id="copy-email">Copy email</button>
   </p>
   <p>
@@ -98,13 +98,17 @@
     <button type="submit" name="subscribe">Subscribe</button>
   </form>
   <p class="muted">Once you've confirmed your email, you're done. (You'll be asked to make a password, but you can ignore this step.)</p>
+
+  <h3>In the meantime</h3>
+  <p>The seminar is still in an early stage of planning.</p>
+  <p>Can't wait? Check out the <a href="https://iliad-intensive.org/">Iliad Intensive curriculum</a>.</p>
 </main>
 
 <script>
   // Copy the contact email to the clipboard.
   (function () {
     var button = document.getElementById('copy-email');
-    var email = document.getElementById('email');
+    var email = document.getElementById('contact-email');
 
     function done(label) {
       button.textContent = label;
