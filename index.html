@@ -47,6 +47,7 @@
       display: inline-block; padding: 0.55rem 1rem; font-weight: 600; text-decoration: none;
       background: var(--accent); color: var(--bg); border-radius: 6px;
     }
+    .buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; }
     html { scroll-behavior: smooth; }
     .signup button {
       padding: 0.55rem 1rem; font: inherit; font-weight: 600; cursor: pointer;
@@ -61,7 +62,10 @@
   <h1>Meetings on AI Alignment</h1>
   <p>Aotearoa New Zealand</p>
   <p>A seminar for NZ researchers and students to explore AI alignment and how to help.</p>
-  <p><a class="button" href="#mailing-list">Join the mailing list</a></p>
+  <p class="buttons">
+    <a class="button" href="#mailing-list">Mailing list</a>
+    <a class="button" href="#resources">Resources</a>
+  </p>
 
   <h3>Concerned about the future in the age of AI?<br>Consider AI alignment.</h3>
   <p>AI poses serious risks, from cyberattacks and economic disruption to potentially existential threats.</p>
@@ -99,9 +103,25 @@
   </form>
   <p class="muted">Once you've confirmed your email, you're done. (You'll be asked to make a password, but you can ignore this step.)</p>
 
-  <h3>In the meantime</h3>
-  <p>The seminar is still in an early stage of planning.</p>
-  <p>Can't wait? Check out the <a href="https://iliad-intensive.org/">Iliad Intensive curriculum</a>.</p>
+  <h3 id="resources">Learn more</h3>
+  <p>The seminar is still in an early stage of planning. Can't wait?</p>
+  <p>Want to understand the case for AI alignment? Read <a href="https://aisafety.info/questions/NM3T">this</a>, or watch <a href="https://www.youtube.com/watch?v=pYXy-A4siMw">this</a> 18min video.</p>
+  <p>Want to do some self-study? Check out the <a href="https://iliad-intensive.org/">Iliad Intensive curriculum</a>.</p>
+  <p>Want an overview of the field? Explore the <a href="https://aisafety.com/map">AI safety map</a>.</p>
+  <ul>
+    <li>Events</li>
+    <li>Communities</li>
+    <li>Self-study</li>
+    <li>Jobs</li>
+    <li>Foundational and experimental research</li>
+    <li>Governance</li>
+    <li>Funding</li>
+    <li>Training</li>
+    <li>Forecasting</li>
+    <li>Newsletters</li>
+    <li>Blogs</li>
+    <li>Podcasts</li>
+  </ul>
 </main>
 
 <script>
